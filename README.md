@@ -1,0 +1,1 @@
+Hi, I'm Sreenivas Bobburi! I am a tech enthusiast who is deeply passionate about IT applications and how they transform the way we work and live. I love exploring new software solutions, streamlining digital workflows, and building technology that makes life easier. When I'm not diving into the latest IT trends, I'm always looking for new ways to expand my technical toolkit."
